@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devtiwari-bit.github.io/Star-RangerFx/sitemap.xml
